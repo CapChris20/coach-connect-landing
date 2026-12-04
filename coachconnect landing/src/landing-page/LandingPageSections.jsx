@@ -37,7 +37,7 @@ import { AutoSlidingFeatureCard as CardCycle } from './AutoSlidingFeatureCard';
 import { CoachConnectTextLogo as Wordmark } from '../app-header-and-nav/CoachConnectTextLogo';
 import { scrollToHash } from '../app-settings-and-helpers/smoothScrollHelper';
 import { WaitlistForm } from '../waitlist-signup/WaitlistForm';
-import { ANNUAL_SAVINGS_COPY, FEE_COPY, TESTFLIGHT_URL, TRIAL_COPY } from '../app-settings-and-helpers/websiteSettings';
+import { ANNUAL_SAVINGS_COPY, FEE_COPY, PRIVACY_URL, TERMS_URL, TESTFLIGHT_URL, TRIAL_COPY } from '../app-settings-and-helpers/websiteSettings';
 import './landing-page.css';
 
 // ===== NAMED CONSTANTS =====
@@ -116,12 +116,12 @@ const WHAT_IS_PIECES = [
   {
     title: 'Pay in the app',
     description: 'Coaching payments without the DM payment links.',
-    has: ['Card payments through Stripe', 'No invoicing tools needed', '10% platform fee per payment', 'Coaches get paid in one system'],
+    has: ['Card payments through Stripe', 'No invoicing tools needed', 'Optional · 5% fee per payment', 'Coaches get paid in one system'],
   },
   {
     title: 'AI Coach',
     description: 'A built-in assistant for the day-to-day logging.',
-    has: ['Logs meals, water, sleep & steps', 'Edits workouts & books sessions', 'Asks to confirm before any change', 'Private — not shared with your trainer'],
+    has: ['Logs meals, water, sleep & steps', 'Edits workouts & books sessions', 'Asks to confirm before any change', 'Your coach sees anything it logs'],
   },
 ];
 
@@ -1195,10 +1195,10 @@ export function JoinNowFooter() {
           <Wordmark size="footer" stacked={false} />
           <p className="text-xs text-white/40">© 2026 Coach Connect</p>
           <div className="flex gap-5 text-xs text-white/45">
-            <a href="#act-arrival" onClick={(e) => scrollToHash(e, '#act-arrival')} data-testid="footer-privacy">
+            <a href={PRIVACY_URL} target="_blank" rel="noreferrer" data-testid="footer-privacy">
               Privacy
             </a>
-            <a href="#act-arrival" onClick={(e) => scrollToHash(e, '#act-arrival')} data-testid="footer-terms">
+            <a href={TERMS_URL} target="_blank" rel="noreferrer" data-testid="footer-terms">
               Terms
             </a>
           </div>

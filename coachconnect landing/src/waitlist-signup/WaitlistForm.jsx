@@ -10,6 +10,7 @@ import { useEffect, useState } from 'react';
 import { ArrowRight, Check } from 'lucide-react';
 import { createWaitlistAccount, explainAuthError } from './createWaitlistAccount';
 import { lookupTrainerId, saveOnboardingProfile } from './saveOnboardingProfile';
+import { PRIVACY_URL, TERMS_URL } from '../app-settings-and-helpers/websiteSettings';
 
 // ===== NAMED CONSTANTS =====
 
@@ -929,6 +930,15 @@ export function WaitlistForm() {
         {isSending ? 'Creating your login…' : 'Create my login'}
         {!isSending && <ArrowRight size={16} />}
       </button>
+
+      {/* Setup asks for health details, so say which policy covers them before the account exists. */}
+      <p className="mt-3 text-xs leading-relaxed text-white/40" data-testid="waitlist-legal">
+        By creating your login you agree to the{' '}
+        <a href={TERMS_URL} target="_blank" rel="noreferrer" className="underline text-white/70 hover:text-white">Terms</a>
+        {' '}and{' '}
+        <a href={PRIVACY_URL} target="_blank" rel="noreferrer" className="underline text-white/70 hover:text-white">Privacy Policy</a>
+        , which covers the health and fitness details you share during setup.
+      </p>
     </form>
   );
 }

@@ -17,7 +17,7 @@
 
 Coach Connect is a two-sided coaching platform:
 
-- **Trainers** run their business: CRM, plan builder, notes/files, in-app Stripe payments (they keep 90%).
+- **Trainers** run their business: CRM, plan builder, notes/files, in-app Stripe payments (they keep 95%).
 - **Clients** find coaches in a marketplace, log training/nutrition, close wellness rings,
   message their coach, and use an AI companion with executable tools (log a meal, swap an exercise).
 
@@ -188,7 +188,7 @@ cubic-bezier(.22,1,.36,1), viewport once at 35%.
 - Eyebrow: `FOR TRAINERS` (purple)
 - Title: **Your whole business, in glass.**
 - Body: "CRM, plan builder, notes, files, and payments in one place. Get paid in-app with
-  Stripe — you keep 90% of every dollar you earn."
+  Stripe — you keep 95% of every dollar you earn."
 
 ### Act 4 — Why Coach Connect (caption, right)
 - Eyebrow: `WHY COACH CONNECT` (cyan)
@@ -205,15 +205,15 @@ cubic-bezier(.22,1,.36,1), viewport once at 35%.
 - Eyebrow: `COACH CONNECT PRO` (orange)
 - Price: **$59.99/mo** (Syne 5xl)
 - Annual line: "Annual: $49/mo — billed $588/yr" + `Save 20%` green chip
-- Trial line (cyan): "3-day free trial — no card games."
+- Trial line (cyan): "14-day free trial — no card games."
 - Benefits (gradient dash bullets): Unlimited clients · AI workouts · Nutrition · Progress · Chat
 - CTA: **Start free trial** (→ `#act-finale`, currently anchor only)
 - Note: "Clients use the app free. They pay their coach in-app via Stripe — trainers keep
-  90% of every payment."
+  95% of every in-app payment."
 
 ### Act 6 — Finale (center)
 - Headline: **One Day `or` Day One!** ("or" in gradient)
-- Subline: "Start free. Build your roster. Keep 90%."
+- Subline: "Start free. Build your roster. Keep 95%."
 - CTAs: **Get Started** (→ `#act-pricing`) · **Browse the marketplace** (→ `#act-client`)
 
 ### Footer

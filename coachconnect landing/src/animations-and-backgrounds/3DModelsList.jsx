@@ -552,7 +552,7 @@ function TrainerMotion() {
 
       <group position={[3.6, -1.6, 0.9]}>
         <Model url={MODELS.coins} size={1.2} />
-        {/* Pink shard on top ≈ the 10% platform fee */}
+        {/* Pink shard on top ≈ the platform fee */}
         <mesh position={[0.15, 0.55, 0.1]}>
           <cylinderGeometry args={[0.18, 0.18, 0.05, 16]} />
           <meshStandardMaterial color="#FF6B9D" emissive="#FF6B9D" emissiveIntensity={1.4} metalness={0.6} />

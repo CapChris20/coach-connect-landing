@@ -193,7 +193,7 @@ const CLIENT_PAGE_SECTIONS = [
       { label: 'Logs for you', text: 'Meals, water, sleep, and steps, logged by asking.' },
       { label: 'Edits and bookings', text: 'It can edit workouts and book sessions for you.' },
       { label: 'Confirms first', text: 'Nothing changes until you approve it in a popup.' },
-      { label: 'Private to you', text: 'Your AI Coach is yours \u2014 it is not shared with your trainer.' },
+      { label: 'Private chats', text: 'Your chats stay private \u2014 what it logs shows up for your coach.' },
     ],
     videos: [
       {

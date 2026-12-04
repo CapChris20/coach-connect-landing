@@ -51,8 +51,8 @@ Browser tab title: Coach Connect — Find your coach. Run your business. One app
 Questions:
 
 - **When does Coach Connect launch?** — Coach Connect is coming soon — we open late 2026, founding trainers first. Join the waitlist below and you will hear from us before the doors open.
-- **How much does it cost?** — Coach Connect Pro is $59.99/mo, or $49/mo billed annually at $588/yr (Save $132/yr). Every plan starts with a 3-day free trial.
-- **Is there a per-client fee?** — No. One flat price covers your whole roster — there are no per-client fees as it grows. Coach Connect takes a 10% platform fee per payment. Stripe's standard card processing fees also apply.
+- **How much does it cost?** — Coach Connect Pro is $59.99/mo, or $49/mo billed annually at $588/yr (Save $132/yr). Every plan starts with a 14-day free trial.
+- **Is there a per-client fee?** — No. One flat price covers your whole roster — there are no per-client fees as it grows. Getting paid in the app is optional; Coach Connect takes a 5% fee only on payments made in the app. Stripe's standard card processing fees also apply.
 - **I'm a client — do I pay for the app?** — The app is free for clients. You find your coach in the marketplace, follow your plan, log your nutrition, and pay your coach in the app.
 - **What does the AI Coach do?** — It can log a meal, water, sleep or steps for you, or edit a workout — and it asks you to confirm before anything changes.
 - **How do payments work?** — Clients pay through Stripe right in the app. No payment links over DM, no separate invoicing tool — payouts are part of the same system as the coaching.
@@ -68,14 +68,14 @@ Pricing box:
 - COACH CONNECT PRO
 - $59.99/mo
 - Annual: $49/mo, billed $588/yr — Save $132/yr
-- 3-day free trial
+- 14-day free trial
 - No per-client fees
 - AI workout plans (3 per month)
 - Nutrition tracking
 - Progress photos and history
 - Messaging
 - Start free trial (button)
-- Clients use the app free and pay their coach in the app. Coach Connect takes a 10% platform fee per payment. Stripe's standard card processing fees also apply.
+- Clients use the app free and pay their coach in the app. Getting paid in the app is optional; Coach Connect takes a 5% fee only on payments made in the app. Stripe's standard card processing fees also apply.
 
 Wide tile:
 
@@ -99,7 +99,7 @@ Small tiles:
 - Email field ("you@example.com") + **Join the waitlist** button
 - Error if the address looks wrong: "That email doesn't look right — check it and try again."
 - After joining: "You're on the list. We'll email you when Coach Connect opens."
-- One email when we open. The app is free for clients; coaches start with a 3-day free trial.
+- One email when we open. The app is free for clients; coaches start with a 14-day free trial.
 - OR SKIP THE LINE (divider)
 - LIVE · IOS BETA chip — **Can't wait 'til late 2026? Good — don't.** Coach Connect is already on iPhones through TestFlight. Grab the beta now, sign in with the login you just made above, and make today Day One — rough edges, early features, and all.
 - **Get the beta** button (Apple icon — opens https://testflight.apple.com/join/rArzZF5v in a new tab; URL lives in `src/config/siteConfig.js` as `TESTFLIGHT_URL`)
@@ -145,7 +145,7 @@ Small tiles:
 
 - 03 · For Trainers — Best Use Cases
 - **Stop running your business out of five apps.**
-- Your roster and client history, messaging, notes and files, a built-in document and spreadsheet editor, session scheduling and weekly reports, plus in-app Stripe payouts. One flat price, no per-client fees. Coach Connect takes a 10% platform fee per payment. Stripe's standard card processing fees also apply.
+- Your roster and client history, messaging, notes and files, a built-in document and spreadsheet editor, session scheduling and weekly reports, plus in-app Stripe payouts. One flat price, no per-client fees. Getting paid in the app is optional; Coach Connect takes a 5% fee only on payments made in the app. Stripe's standard card processing fees also apply.
 - ONLINE COACH — **A roster in your pocket** — Your roster, client history, plans and messages for a fully remote client list — in one app, not five.
 - IN-PERSON PT — **Sessions + homework, one thread** — Schedule sessions, program the work between them, and see check-ins as they land — no more "did you go?" texts.
 - HYBRID COACH — **Both lanes, one system** — In-person and online clients share plans, messaging and scheduling. Clients pay you in the app through Stripe.
