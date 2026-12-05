@@ -667,8 +667,11 @@ function QuestionField({ field, answers, onChange, showLabel, frameClass }) {
  */
 function answersForFirestore(answers) {
   const shapedAnswers = { ...answers };
-  // The typed code is only for the lookup. The API links on trainerId.
+  // The API links on trainerId only when the typed code matches that trainer's own code,
+  // so the code goes along as trainerInviteCode. The profile does not keep it.
+  const typedTrainerCode = String(answers.trainerCode || '').trim();
   delete shapedAnswers.trainerCode;
+  if (typedTrainerCode && answers.trainerId) shapedAnswers.trainerInviteCode = typedTrainerCode;
 
   const height = answers.height;
   const feet = height && height.feet !== '' ? Number(height.feet) : null;
